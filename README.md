@@ -10,8 +10,8 @@ We systematically compare four offline reinforcement learning methods—Behavior
 - **Mark Wang** (National Taiwan University)
 
 ## Repository structure
+```
 offline-rl-empirical/
-
 ├── corl_patches/          # Patched CORL algorithm files
 │   ├── td3_bc.py          # TD3+BC with subsample + augment hooks
 │   ├── iql.py             # IQL with subsample + augment hooks
@@ -25,14 +25,20 @@ offline-rl-empirical/
 │   ├── iql/
 │   └── cql/
 ├── scripts/               # Launch and analysis scripts
-│   ├── launch_{bc,td3bc,iql,cql}.sh         # 100% baseline (27 runs each)
-│   ├── launch_{iql,cql}partial.sh          # Partial sweep (36 runs each)
-│   ├── aggregate_all_results.py             # Aggregate log files into CSV/MD
-│   └── check{progress,partial_progress}.sh # Progress monitoring
+│   ├── launch_bc.sh
+│   ├── launch_td3bc.sh
+│   ├── launch_iql.sh
+│   ├── launch_cql.sh
+│   ├── launch_iql_partial.sh
+│   ├── launch_cql_partial.sh
+│   ├── aggregate_all_results.py
+│   ├── check_progress.sh
+│   └── check_partial_progress.sh
 └── results/               # Aggregated results
-├── all_results_aggregated.md
-├── results_baseline.csv
-└── results_partial.csv
+    ├── all_results_aggregated.md
+    ├── results_baseline.csv
+    └── results_partial.csv
+```
 
 ## Setup
 
