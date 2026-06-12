@@ -1,0 +1,10 @@
+torch>=2.0.0
+numpy>=1.21,<2.0
+gym>=0.17,<0.27
+mujoco-py==2.1.2.14
+cython<3
+pyrallis>=0.3
+pyyaml>=5.4
+wandb>=0.12
+tqdm
+# D4RL (install separately): pip install git+https://github.com/Farama-Foundation/D4RL.git

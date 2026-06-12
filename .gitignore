@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.bak
+*.log
+wandb/
+configs/iql_partial/
+configs/cql_partial/
+.DS_Store
